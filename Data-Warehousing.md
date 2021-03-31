@@ -12,6 +12,8 @@ The components of a fact scheme are:
 
 ![alt text](https://www.researchgate.net/profile/Matteo-Golfarelli/publication/2292793/figure/fig1/AS:669437120241693@1536617655739/The-SALE-fact-scheme.png)
 
+As we can see in the figure above, a fact scheme is strucutered as a quasi-tree whose root is a fact. A fact is represented by a box which reports the fact name (SALE) and, usually, one or more measures ({qty sold, revenue, nº of customers}). Dimension attributes are represented by circles and are attached directly to the fact ({product, store, date}). Non-dimension attributes are always terminal within the quasi-tree, and are represented by lines (e.g, phone).
+
 ## References
 <a id="1">[1]</a> 
 Golfarelli, Matteo, Dario Maio, and Stefano Rizzi. 1998.
