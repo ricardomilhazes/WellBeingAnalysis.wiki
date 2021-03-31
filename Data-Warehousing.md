@@ -1,4 +1,4 @@
-## Dimensional Fact Model: A Conceptual Model For Data Warehouse
+## Dimensional Fact Model: A Conceptual Model For Data Warehouse [[1]](#1)
 
 A _dimensional scheme_ consists of a set of _fact schemes_ that are represented by directed, acyclic and weakly connected graphs.
 
