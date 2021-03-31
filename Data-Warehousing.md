@@ -10,7 +10,7 @@ The components of a fact scheme are:
 
 ### Example : Sale Fact Scheme
 
-![alt text](https://www.researchgate.net/profile/Matteo-Golfarelli/publication/220095043/figure/fig1/AS:341424542371842@1458413362784/The-SALE-fact-scheme-Arrows-are-placed-by-convention-only-on-the-attributes-where-two-or.png)
+![alt text](https://www.researchgate.net/profile/Matteo-Golfarelli/publication/2292793/figure/fig1/AS:669437120241693@1536617655739/The-SALE-fact-scheme.png)
 
 ## References
 <a id="1">[1]</a> 
