@@ -1,3 +1,9 @@
+# Introduction
+
+## Definition
+
+## Utility
+
 # Dimensional Fact Model: A Conceptual Model For Data Warehouse [[1]](#1)
 
 ## The Dimensional Fact Model
