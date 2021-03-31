@@ -10,6 +10,7 @@ The components of a fact scheme are:
 
 ## References
 <a id="1">[1]</a> 
-Dijkstra, E. W. (1968). 
-Go to statement considered harmful. 
-Communications of the ACM, 11(3), 147-148.
+Golfarelli, Matteo, Dario Maio, and Stefano Rizzi. 1998.
+“The Dimensional Fact Model: A Conceptual Model for Data Warehouses.”
+International Journal of Cooperative Information Systems.
+https://doi.org/10.1142/s0218843098000118.
