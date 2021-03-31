@@ -34,6 +34,12 @@ Not every possible combination of values necessarily originates a primary fact i
 
 Since analysing data at the maximum level of detail is often overwhelming, it may be useful to aggregate primary fact instances at different levels of abstraction, each corresponding to an aggregation pattern; if a given dimension is not interesting for the current analysis, aggregation is carried out over all the possible values that a dimension can assume. This operation is called _**roll-up**_ in OLAP terminology. Aggregating patterns has to be done carefully since not all of them are legal aggregations, such as {brand, month} in the sale scheme being that 'nº of customers' cannot be aggregated along the product hierarchy.
 
+### Representing queries on the dimensional scheme
+
+### Additivity
+
+### Empty Facts
+
 ## References
 <a id="1">[1]</a> 
 Golfarelli, Matteo, Dario Maio, and Stefano Rizzi. 1998.
