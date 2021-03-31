@@ -7,3 +7,9 @@ The components of a fact scheme are:
 * **measures** - valued attributes which describe the fact from different points of view (e.g, each sale is measured by it's revenue)
 * **dimensions** - represent discrete attributes which determine the minimum granularity adopted to represent facts (e.g, sale dimensions: product; store; date)
 * **hierarchies** - are made up of discrete _dimension attributes_ linked by -to-one relationships, and determine how facts may be aggregated and selected significantly for the decision-making process. The root of a hierarchy is a dimension. A hierarchy rooted in the **product** dimension will probably include dimension attributes such as: **type**, **category**, **department** and **department manager**. Hierarchies may also include _non-dimension attributes_ that contain additional information about a dimension attribute. A non_dimension attribute about dimension attribute **department** can be: **department address**.
+
+## References
+<a id="1">[1]</a> 
+Dijkstra, E. W. (1968). 
+Go to statement considered harmful. 
+Communications of the ACM, 11(3), 147-148.
