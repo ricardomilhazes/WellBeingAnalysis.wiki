@@ -1,12 +1,12 @@
-# Introduction
+## Introduction
 
-## Definition
+### Definition
 
-## Utility
+### Utility
 
-# Dimensional Fact Model: A Conceptual Model For Data Warehouse [[1]](#1)
+## Dimensional Fact Model: A Conceptual Model For Data Warehouse [[1]](#1)
 
-## The Dimensional Fact Model
+### The Dimensional Fact Model
 
 A _dimensional scheme_ consists of a set of _fact schemes_ that are represented by directed, acyclic and weakly connected graphs.
 
@@ -26,7 +26,7 @@ Optional relationships between pair of attributes are represented by marking wit
 
 A measure is additive on a dimension if its values can be aggregated along the corresponding hierarchy by the sum operator. If this appens mj (measure j) and dj (dimension j) are connected by a dashed line labelled with all aggregation operators (if any) such as AVG, MIN or MAX.
 
-## Fact Instances
+### Fact Instances
 
 ## References
 <a id="1">[1]</a> 
