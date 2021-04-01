@@ -28,11 +28,11 @@ A measure is additive on a dimension if its values can be aggregated along the c
 
 ### Fact Instances
 
-_Primary fact instances_ represent the units of information present within the Data Warehouse, each characterized by exactly on value for each measure. In the sale scheme, each primary fact instance describes the sales of one product during one day in one store adopting one promotion (can include 'no promotion').
+_Primary fact instances_ represent the units of information present within the Data Warehouse, each characterized by exactly one value for each measure. In the sale scheme, each primary fact instance describes the sales of one product during one day in one store adopting one promotion (can include 'no promotion').
 
 Not every possible combination of values necessarily originates a primary fact instance. For instance, in the sale scheme, a missing primary fact instance denotes that a product was not on sale on a given day in a given store; this is different from having qty=0 which means that the product was on sale but it remained unsold. To solve this, it might be reasonable to assume that all products are always on sale, hence, that a missing primary fact instace denotes that the product remained unsold.
 
-Since analysing data at the maximum level of detail is often overwhelming, it may be useful to aggregate primary fact instances at different levels of abstraction, each corresponding to an aggregation pattern; if a given dimension is not interesting for the current analysis, aggregation is carried out over all the possible values that a dimension can assume. This operation is called _**roll-up**_ in OLAP terminology. Aggregating patterns has to be done carefully since not all of them are legal aggregations, such as {brand, month} in the sale scheme being that 'nº of customers' cannot be aggregated along the product hierarchy.
+Since analysing data at the maximum level of detail is often overwhelming, it may be useful to aggregate primary fact instances at different levels of abstraction, each corresponding to an aggregation pattern (_secondary fact instances_); if a given dimension is not interesting for the current analysis, aggregation is carried out over all the possible values that a dimension can assume. This operation is called _**roll-up**_ in OLAP terminology. Aggregating patterns has to be done carefully since not all of them are legal aggregations, such as {brand, month} in the sale scheme being that 'nº of customers' cannot be aggregated along the product hierarchy.
 
 ### Representing queries on the dimensional scheme
 
