@@ -40,14 +40,14 @@ DW queries are aimed at extracting summary data to fill structured reports to be
 
 To denote sect of fact instances we use _fact instance expressions_. A fact instance expression has the general form:
 
-<_fact instace expression_> ::= <_fact name_>(<_pattern clause_>;<_selection clause_>)
-<_pattern clause_> ::= comma-list of <_pattern elements_> (describes a pattern)
-<_pattern elements_> ::= <_dimension name_>|<_dimension name_>.<_attribute name_> (set of Boolean predicates which may either select a subset of the aggregated fact instances or affect the way fact instances are aggregated)
-<_selection clause_> ::= comma-list of <_predicate_>
+1. <_fact instace expression_> ::= <_fact name_>(<_pattern clause_>;<_selection clause_>)
+2. <_pattern clause_> ::= comma-list of <_pattern elements_> (describes a pattern)
+3. <_pattern elements_> ::= <_dimension name_>|<_dimension name_>.<_attribute name_> (set of Boolean predicates which may either select a subset of the aggregated fact instances or affect the way fact instances are aggregated)
+4. <_selection clause_> ::= comma-list of <_predicate_>
 
 If an attribute involved either in a patter caluse or in a selection clause is not a dimension, it should be referenced by prefixing its dimension name.
 
-<_measure values_> ::= <_fact instace expression_>.<_measure_>
+5. <_measure values_> ::= <_fact instace expression_>.<_measure_>
 
 Examples (using internal and external predicates):
 
