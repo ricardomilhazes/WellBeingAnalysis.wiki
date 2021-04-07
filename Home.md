@@ -7,6 +7,11 @@ This wiki aims to clarify every subject of the project, such as data warehousing
 
 ## What is Sentiment Analysis?
 
+Sentiment analysis represents the computational study of an individual's opinions, attitudes or emotions in relation to a given subject. This subject can represent an individual or group of individuals, an event or a topic. There are 3 types of sentiment analysis levels: 
+* document level - 
+* sentence level - 
+* aspect level - 
+
 ## What is Data Warehousing?
 
 ## Generating Well-Being Indexes through Sentiment Analysis
