@@ -1,0 +1,1 @@
+This page aims to clarify the testing phase of this project
