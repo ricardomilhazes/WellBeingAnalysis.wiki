@@ -1,0 +1,1 @@
+This page aims to explain the process of generating well-being indexes through sentiment analysis, and storing them in a multidimensional database.
