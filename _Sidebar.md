@@ -1,5 +1,5 @@
 * <a href="https://github.com/ricardomilhazes/WellBeingAnalysis/wiki">Home</a>
-* Background and literature
-* How it works
-* Development
-* Testing
+* <a href="https://github.com/ricardomilhazes/WellBeingAnalysis/wiki">Background and literature</a>
+* <a href="https://github.com/ricardomilhazes/WellBeingAnalysis/wiki">How it works</a>
+* <a href="https://github.com/ricardomilhazes/WellBeingAnalysis/wiki">Development</a>
+* <a href="https://github.com/ricardomilhazes/WellBeingAnalysis/wiki">Testing</a>
