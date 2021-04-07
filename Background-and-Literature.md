@@ -51,8 +51,6 @@ Examples (using internal and external predicates):
 
 ### Additivity
 
-### Empty Facts
-
 ## References
 <a id="1">[1]</a> 
 Golfarelli, Matteo, Dario Maio, and Stefano Rizzi. 1998.
