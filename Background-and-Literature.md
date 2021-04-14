@@ -28,7 +28,7 @@ Not every possible combination of values necessarily originates a primary fact i
 
 Since analysing data at the maximum level of detail is often overwhelming, it may be useful to aggregate primary fact instances at different levels of abstraction, each corresponding to an aggregation pattern (_secondary fact instances_); if a given dimension is not interesting for the current analysis, aggregation is carried out over all the possible values that a dimension can assume. This operation is called _**roll-up**_ in OLAP terminology. Aggregating patterns has to be done carefully since not all of them are legal aggregations, such as {brand, month} in the sale scheme being that 'nº of customers' cannot be aggregated along the product hierarchy.
 
-### Representing queries on the dimensional scheme
+<!-- ### Representing queries on the dimensional scheme
 
 DW queries are aimed at extracting summary data to fill structured reports to be analysed for decisional or statistical purposes. On the DFM, a DW query can be represented by the set of fact instances, at any aggregation level, whose measure value are to be retrieved.
 
@@ -48,7 +48,7 @@ Examples (using internal and external predicates):
 * SALE(data, product, store, promotion; date.year>'1995', product='P5').qtySold - returns the quantities of product P5 sold in each store, with each promotion, during each day since 1995.
 * SALE(data.month, product.type; data.month='JAN98', product.category='food') - denotes the total sales of each type of products of category 'food' for January 1998. Predicate on month and category are external since it restricts the sert of secondary fact instances to be returned.
 * SALE(data.month, product.type; data.month='JAN98', product.brand='General') - denotes the total sales of each type of products of brand 'General' for January 1998. Predicate on brand is internal since it selects which primary fact instances will form each secondary fact instance.
-
+-->
 ### Additivity
 
 ## References
