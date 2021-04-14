@@ -1,8 +1,6 @@
-This page aims to detail the deployment phase
-
-## Data warehouse Design
+## Data Warehouse Design
 
 ### Conceptual Model
 ### Logical Model
 
-## Dashboard development
+## Dashboard Development
